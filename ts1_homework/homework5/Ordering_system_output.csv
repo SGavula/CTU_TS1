@@ -1,0 +1,16 @@
+# ACTS Test Suite Generation: Tue Apr 15 17:58:09 CEST 2025
+#  '*' represents don't care value 
+# Degree of interaction coverage: 2
+# Number of parameters: 5
+# Maximum number of values per parameter: 3
+# Number of configurations: 9
+Registration,Name_Surname,Destination,DateOfBirth,Discount
+false,NULL,OutsideEU,DD.MM.YYYY,Retiree
+true,NULL,InEU,MM/DD/YYYY,DiscountCoupon
+false,NULL,InEU,YYYY-MM-DD,Student
+true,Letters,OutsideEU,DD.MM.YYYY,DiscountCoupon
+false,Letters,OutsideEU,MM/DD/YYYY,Student
+true,Letters,InEU,YYYY-MM-DD,Retiree
+true,SpecialCharacters,InEU,DD.MM.YYYY,Student
+false,SpecialCharacters,OutsideEU,MM/DD/YYYY,Retiree
+false,SpecialCharacters,OutsideEU,YYYY-MM-DD,DiscountCoupon

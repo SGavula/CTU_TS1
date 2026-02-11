@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<System name="Ordering System">
+  <Parameters>
+    <Parameter id="0" name="Registration" type="2">
+      <values>
+        <value>true</value>
+        <value>false</value>
+      </values>
+      <basechoices />
+      <invalidValues />
+    </Parameter>
+    <Parameter id="1" name="Name_Surname" type="1">
+      <values>
+        <value>NULL</value>
+        <value>Letters</value>
+        <value>SpecialCharacters</value>
+      </values>
+      <basechoices />
+      <invalidValues />
+    </Parameter>
+    <Parameter id="2" name="Destination" type="1">
+      <values>
+        <value>InEU</value>
+        <value>OutsideEU</value>
+      </values>
+      <basechoices />
+      <invalidValues />
+    </Parameter>
+    <Parameter id="3" name="DateOfBirth" type="1">
+      <values>
+        <value>DD.MM.YYYY</value>
+        <value>MM/DD/YYYY</value>
+        <value>YYYY-MM-DD</value>
+      </values>
+      <basechoices />
+      <invalidValues />
+    </Parameter>
+    <Parameter id="4" name="Discount" type="1">
+      <values>
+        <value>Student</value>
+        <value>Retiree</value>
+        <value>DiscountCoupon</value>
+      </values>
+      <basechoices />
+      <invalidValues />
+    </Parameter>
+  </Parameters>
+  <OutputParameters />
+  <Relations />
+  <Constraints />
+  <Testset doi="2">
+    <Testcase TCNo="0">
+      <Value>1</Value>
+      <Value>false</Value>
+      <Value>NULL</Value>
+      <Value>OutsideEU</Value>
+      <Value>DD.MM.YYYY</Value>
+      <Value>Retiree</Value>
+    </Testcase>
+    <Testcase TCNo="1">
+      <Value>2</Value>
+      <Value>true</Value>
+      <Value>NULL</Value>
+      <Value>InEU</Value>
+      <Value>MM/DD/YYYY</Value>
+      <Value>DiscountCoupon</Value>
+    </Testcase>
+    <Testcase TCNo="2">
+      <Value>3</Value>
+      <Value>false</Value>
+      <Value>NULL</Value>
+      <Value>InEU</Value>
+      <Value>YYYY-MM-DD</Value>
+      <Value>Student</Value>
+    </Testcase>
+    <Testcase TCNo="3">
+      <Value>4</Value>
+      <Value>true</Value>
+      <Value>Letters</Value>
+      <Value>OutsideEU</Value>
+      <Value>DD.MM.YYYY</Value>
+      <Value>DiscountCoupon</Value>
+    </Testcase>
+    <Testcase TCNo="4">
+      <Value>5</Value>
+      <Value>false</Value>
+      <Value>Letters</Value>
+      <Value>OutsideEU</Value>
+      <Value>MM/DD/YYYY</Value>
+      <Value>Student</Value>
+    </Testcase>
+    <Testcase TCNo="5">
+      <Value>6</Value>
+      <Value>true</Value>
+      <Value>Letters</Value>
+      <Value>InEU</Value>
+      <Value>YYYY-MM-DD</Value>
+      <Value>Retiree</Value>
+    </Testcase>
+    <Testcase TCNo="6">
+      <Value>7</Value>
+      <Value>true</Value>
+      <Value>SpecialCharacters</Value>
+      <Value>InEU</Value>
+      <Value>DD.MM.YYYY</Value>
+      <Value>Student</Value>
+    </Testcase>
+    <Testcase TCNo="7">
+      <Value>8</Value>
+      <Value>false</Value>
+      <Value>SpecialCharacters</Value>
+      <Value>OutsideEU</Value>
+      <Value>MM/DD/YYYY</Value>
+      <Value>Retiree</Value>
+    </Testcase>
+    <Testcase TCNo="8">
+      <Value>9</Value>
+      <Value>false</Value>
+      <Value>SpecialCharacters</Value>
+      <Value>OutsideEU</Value>
+      <Value>YYYY-MM-DD</Value>
+      <Value>DiscountCoupon</Value>
+    </Testcase>
+  </Testset>
+  <Header>
+    <Value />
+    <Value>Registration</Value>
+    <Value>Name_Surname</Value>
+    <Value>Destination</Value>
+    <Value>DateOfBirth</Value>
+    <Value>Discount</Value>
+  </Header>
+  <Stat-Data>
+    <ExecutionTime>0.015</ExecutionTime>
+    <MaxDomainSize>3</MaxDomainSize>
+    <MinDomainSize>2</MinDomainSize>
+    <TotalNoOfCombination>67</TotalNoOfCombination>
+    <TotalNoOfTests>9</TotalNoOfTests>
+    <Algorithm>IPOG</Algorithm>
+  </Stat-Data>
+</System>
+
